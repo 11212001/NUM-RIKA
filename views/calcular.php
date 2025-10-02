@@ -14,10 +14,12 @@
         <img class="logo" src="../imagenes/logo.png" alt="logo">
      
             <form action="../controllers/calculoscontroller.php" method="POST">
+                <!--Recibe el nombre del usuario-->
                 <label for="nombre">Nombre:</label>
                 <input type="text" id="nombre" name="nombre" required>
                 <br><br>
 
+                <!-- Recibe los números a calcular-->
                 <label for="numeros">Números:</label>
                 <input type="text" id="numeros" name="numeros" required placeholder="Ej: 10, 20, 30">
                 <br><br>

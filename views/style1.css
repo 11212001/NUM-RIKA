@@ -1,25 +1,29 @@
-body{
+body {
     background: url("../imagenes/gif1.gif") no-repeat center center fixed;
     background-size: cover;
     font-family: 'Times New Roman', Times, serif;
     margin-top: 200px;
-    align-items: center;  
+    align-items: center;
 }
 
 .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
+/* Logo-diseño */
 .logo {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;}
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100px;
+    border-radius: 10px;
+}
 
 /*Contenedor*/
 
-.caja1{
+.caja1 {
     background-color: rgb(198, 169, 224);
     border-radius: 10px;
     padding: 20px;
@@ -35,9 +39,10 @@ body{
     justify-content: space-between;
 }
 
-.btn{
-    
-    padding: 10px ,5px;
+/* Boton */
+.btn {
+
+    padding: 10px, 5px;
     border-radius: 10px;
     width: 100px;
     margin: 0 auto;
@@ -46,17 +51,7 @@ body{
 
 }
 
-.btn:hover{
+.btn:hover {
     background: #9452eb;
 }
 
-.logo{
-    width: 100px;
-    border-radius: 10px;
-}
-
-/*Titulo*/
-
-.text{
-
-}

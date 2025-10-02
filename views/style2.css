@@ -10,7 +10,7 @@ body{
   justify-content: space-between;
   align-items: center;
 }
-
+/* Diseño-logo */
 .logo {
   display: flex;
   justify-content: space-between;
@@ -19,7 +19,7 @@ body{
   border-radius: 20px;
 }
 
-
+/* Contenedor */
   .caja1{
     background-color: rgb(198, 169, 224);
     border-radius: 10px;
@@ -36,6 +36,7 @@ body{
     justify-content: space-between;
 }
 
+/* Botón */
 .btn{
     
     padding: 10px ,5px;

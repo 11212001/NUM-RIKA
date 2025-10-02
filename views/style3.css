@@ -15,11 +15,8 @@ body{
   
 }
 
-.logo {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;}
 
+  /* Contenedor */
   .caja1{
     background-color: rgb(198, 169, 224);
     border-radius: 10px;
@@ -36,6 +33,7 @@ body{
     justify-content: space-between;
 }
 
+/* Botón */
 .btn{
     
     padding: 10px ,5px;
@@ -51,6 +49,8 @@ body{
 .btn:hover{
     background: #9452eb;
 }
+
+/* Diseño-logo */
 
 .logo{
 display: flex;
