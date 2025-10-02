@@ -4,29 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>resultado</title>
-    <link rel="stylesheet" href="style3.css">
+    <title>Resultado</title>
+    <link rel="stylesheet" href="../views/style3.css">
 </head>
 
 <body>
     <section class="caja1">
         <header class="header">
-        <img class="logo" src="../imagenes/logo.png" alt="logo">
-        <div>
-            <h2>
-                <?php echo htmlspecialchars($nombre); ?>
-                Este es tu resultado
-            </h2>
-            <p>Media:
-                <?php echo $media; ?>
-            </p>
-            <p>Desviación:
-                <?php echo $desviacion; ?>
-            </p>
-            <a href="../views/index.html">Volver al inicio</a>
+            <img class="logo" src="../imagenes/logo.png" alt="logo">
+            <div>
+                <h2><?php echo htmlspecialchars($nombre); ?>, este es tu resultado</h2>
+                <p>Media: <?php echo round( $media,2); ?></p>
+                <p>Desviación: <?php echo round($desviacion,2) ; ?></p>
 
-            </header>
-        </div>
+                <button class="btn" onclick="window.location.href='../views/index.html'">
+                    Inicio
+                </button>
+
+            </div>
+        </header>
     </section>
 </body>
 
