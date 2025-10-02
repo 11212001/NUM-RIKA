@@ -14,5 +14,5 @@ if($_SERVER['REQUEST_METHOD']=== 'POST') {
 
     include '../views/resultado.php';
 }else{
-    include '../views/index.php';
+    include '../views/index.html';
 }

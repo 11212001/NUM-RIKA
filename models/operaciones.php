@@ -37,7 +37,12 @@ class Operaciones{
     return $suma / $n; # se dividen la suma total por la cantidad de números ingresados
     }
 
-    // Calcular la desviación 
+    // Calcular la desviación
+     public function Desviacion(){
+        $n = count($this->numeros);
+        if ($n === 0) {
+            return 0;
+        } 
 
     $media = $this->Media(); #Se llama a el metodo que calcula la desviación
 
@@ -52,3 +57,4 @@ class Operaciones{
 
 }
 
+}

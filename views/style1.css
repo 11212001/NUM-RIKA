@@ -1,5 +1,6 @@
 body{
-   background-image:url(../imagenes/fondo.jfif) ;
+    background: url("../imagenes/gif1.gif") no-repeat center center fixed;
+    background-size: cover;
     font-family: 'Times New Roman', Times, serif;
     margin-top: 200px;
     align-items: center;  
@@ -19,7 +20,7 @@ body{
 /*Contenedor*/
 
 .caja1{
-    background-color: rgb(173, 113, 230);
+    background-color: rgb(198, 169, 224);
     border-radius: 10px;
     padding: 20px;
     margin-top: 500px;
